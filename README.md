@@ -1,11 +1,32 @@
-<div align="center">
+# Nexus Contábil
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Plataforma base de demonstração (SaaS) para escritórios de contabilidade. 
+Desenvolvida com foco em prospecção comercial, ela apresenta uma landing page corporativa, um portal do cliente seguro (upload de documentos, status) e um painel de gestão interno para o escritório.
 
-  <h1>Built with AI Studio</h2>
+## Funcionalidades
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Landing Page**: Apresentação de serviços (abertura de MEI, folha, impostos) e contato.
+- **Portal do Cliente**: Área logada para upload de documentos fiscais e consulta de pendências.
+- **Painel Administrativo (Escritório)**: Visão geral da carteira de clientes, status de onboarding e recebimento de documentos.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tecnologias Utilizadas
 
-</div>
+- React + TypeScript
+- Vite
+- Tailwind CSS
+- Lucide React (Ícones)
+- Persistência Local (Local Storage para fins de demonstração)
+
+## Como rodar o projeto
+
+1. Instale as dependências:
+   ```bash
+   npm install
+   ```
+
+2. Rode o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
+
+3. Acesse `http://localhost:3000` no seu navegador.
